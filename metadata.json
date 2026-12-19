@@ -1,0 +1,6 @@
+{
+  "name": "Lakshay Visuals Invoice Studio",
+  "description": "Professional, secure invoice generator and billing workspace for Lakshay Visuals with live preview, PDF export, and role-based team management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
